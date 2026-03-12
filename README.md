@@ -1,73 +1,153 @@
-# Welcome to your Lovable project
+# IEEE Circuits and Systems Society (CASS) – Kerala Chapter Website
 
-## Project info
+## Overview
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+This project is a **responsive website prototype** designed for the **IEEE Circuits and Systems Society (CASS) Kerala Chapter**.
+The website provides information about the chapter, upcoming events, past activities, leadership team, and contact details.
 
-## How can I edit this code?
+The goal of this project is to create a **modern, clean, and professional web platform** that represents the IEEE CASS Kerala Chapter and helps students, researchers, and professionals stay informed about activities and opportunities.
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+## Features
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+### 1. Home Page
 
-Changes made via Lovable will be committed automatically to this repo.
+* Hero section with chapter title and introduction
+* Brief overview of the IEEE Circuits and Systems Society
+* Call-to-action buttons for navigation
 
-**Use your preferred IDE**
+### 2. About Section
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+* Introduction to IEEE CASS
+* Vision and mission of the Kerala Chapter
+* Information about the role of circuits and systems in modern technology
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### 3. Events Section
 
-Follow these steps:
+* Displays **upcoming events**
+* Shows **past events**
+* Event cards include title, date, location, and short description
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### 4. Team Section
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+* Displays the **executive committee members**
+* Each member includes:
 
-# Step 3: Install the necessary dependencies.
-npm i
+  * Name
+  * Role
+  * Photo placeholder
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+### 5. Statistics / Achievements
+
+* Highlights chapter achievements such as:
+
+  * Number of members
+  * Events conducted
+  * Workshops organized
+
+### 6. Contact Section
+
+* Contact form for inquiries
+* Email contact
+* Social media links
+
+---
+
+## Technologies Used
+
+This project was built using modern web technologies:
+
+* **React** – Frontend framework for building the user interface
+* **Vite** – Fast development and build tool
+* **TypeScript** – Typed JavaScript for better code reliability
+* **Tailwind CSS** – Utility-first CSS framework for responsive design
+* **shadcn/ui** – UI components for modern interface design
+
+---
+
+## Installation
+
+Clone the repository:
+
+```
+git clone <your-repository-link>
+```
+
+Navigate to the project directory:
+
+```
+cd kerala-cass-connect
+```
+
+Install dependencies:
+
+```
+npm install
+```
+
+Run the development server:
+
+```
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Open your browser and go to:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```
+http://localhost:5173
+```
 
-**Use GitHub Codespaces**
+---
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Deployment
 
-## What technologies are used for this project?
+The website can be deployed using platforms such as:
 
-This project is built with:
+* Netlify
+* Vercel
+* GitHub Pages
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+After deployment, include the **live website link** in the submission form.
 
-## How can I deploy this project?
+---
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+## Project Structure
 
-## Can I connect a custom domain to my Lovable project?
+```
+src/
+ ├── components/
+ │   ├── HeroSection
+ │   ├── AboutSection
+ │   ├── EventsSection
+ │   ├── TeamSection
+ │   ├── StatsSection
+ │   └── ContactSection
+ ├── pages/
+ ├── App.tsx
+ └── main.tsx
+```
 
-Yes, you can!
+---
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## Future Improvements
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Possible future enhancements include:
+
+* Real event data integration
+* Event registration system
+* Member login portal
+* Newsletter subscription
+* Photo gallery for events
+
+---
+
+## Author
+
+Developed as a prototype website for the **IEEE Circuits and Systems Society – Kerala Chapter**.
+
+---
+
+## License
+
+This project is created for educational and demonstration purposes.
